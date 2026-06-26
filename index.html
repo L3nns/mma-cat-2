@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save Our Wildlife</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+ 
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="eyebrow">Conservation campaign</p>
+
+    
+    <h1>Save Our Wildlife</h1>
+  </header>
+
+  <main id="main" class="container">
+    <section class="video-section" aria-labelledby="video-title">
+      <h2 id="video-title" class="visually-hidden">Wildlife campaign video</h2>
+
+     
+      <div id="videoFrame" class="video-frame">
+        <video id="wildlifeVideo" controls preload="metadata" width="960">
+          <source src="wildlife.mp4" type="video/mp4" />
+         
+          <track kind="captions" src="wildlife-captions.vtt" srclang="en" label="English" default />
+          
+          Your browser does not support the video tag.
+          <a href="wildlife.mp4">Download the wildlife video</a> instead.
+        </video>
+      </div>
+
+     
+      <p class="description">
+        Across the globe, thousands of species are losing their homes to habitat loss
+        and a changing climate. Watch our short film to meet the animals we protect —
+        and see how your support keeps their habitats safe for generations to come.
+      </p>
+
+      
+      <button id="toggleBtn" type="button" class="btn" aria-controls="wildlifeVideo">
+        Play video
+      </button>
+
+      
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Save Our Wildlife. Together we can protect every habitat.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
